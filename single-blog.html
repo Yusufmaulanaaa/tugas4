@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar CSS Grid — Yusuf Maulana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <h2>Yusuf Maulana</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="works.html">Works</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Article -->
+    <main>
+      <article class="article">
+        <h1>Belajar CSS Grid: Panduan Lengkap untuk Pemula</h1>
+        <p style="opacity:0.7; margin-bottom:1rem;">🗓️ Dipublikasikan pada <strong>22 Oktober 2025</strong> • Oleh <strong>Yusuf Maulana</strong></p>
+
+        <img src="assets/image/cssgrid.jpg" alt="Gambar Artikel CSS Grid">
+
+        <p>
+          <strong>CSS Grid</strong> adalah salah satu fitur paling kuat dalam CSS modern. Dengan grid, kita bisa mengatur tata letak halaman secara fleksibel, efisien, dan responsif tanpa memerlukan banyak trik layout seperti float atau positioning manual.
+        </p>
+
+        <h2>1. Apa Itu CSS Grid?</h2>
+        <p>
+          CSS Grid adalah sistem dua dimensi untuk membuat layout berbasis kolom dan baris. Ini berarti kamu bisa mengatur elemen dalam arah horizontal dan vertikal sekaligus.  
+          Sintaksnya sederhana — cukup mendefinisikan <code>display: grid;</code> dan menentukan ukuran kolom serta baris menggunakan <code>grid-template-columns</code> dan <code>grid-template-rows</code>.
+        </p>
+
+        <pre style="background:#111; padding:1rem; border-radius:8px; overflow-x:auto;">
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+        </pre>
+
+        <h2>2. Mengapa Harus Menggunakan Grid?</h2>
+        <ul>
+          <li>Mengatur layout kompleks dengan mudah.</li>
+          <li>Lebih rapi dan konsisten dibandingkan flexbox untuk layout besar.</li>
+          <li>Mendukung media query untuk tampilan responsif.</li>
+        </ul>
+
+        <h2>3. Contoh Implementasi Grid di Halaman Web</h2>
+        <p>
+          Dalam proyek portofolio ini, CSS Grid digunakan untuk menyusun layout utama halaman seperti <strong>homepage, works, dan blog</strong>.  
+          Grid membuat tampilan seimbang antara teks dan gambar, serta memastikan elemen tetap proporsional pada berbagai ukuran layar.
+        </p>
+
+        <img src="assets/image/implementasigrid.png" alt="Contoh Implementasi Grid" style="border-radius:10px; box-shadow:var(--shadow); margin:1rem 0;">
+
+        <h2>4. Kesimpulan</h2>
+        <p>
+          Dengan memahami CSS Grid, kamu dapat membangun website yang modern, responsif, dan rapi.  
+          Pelajari kombinasi antara <code>grid-template</code>, <code>gap</code>, dan <code>auto-fit</code> agar desainmu fleksibel tanpa perlu framework tambahan.
+        </p>
+
+        <blockquote style="border-left:4px solid var(--accent-color); padding-left:1rem; opacity:0.9;">
+          “CSS Grid adalah fondasi layout web modern — kuasai ini, maka kamu menguasai desain struktur halaman.”
+        </blockquote>
+
+        <p style="margin-top:2rem;">
+          Terima kasih sudah membaca! Jangan lupa baca artikel lainnya di <a href="blog.html" style="color:var(--accent-color);">halaman blog</a>.
+        </p>
+
+        <a href="blog.html" class="btn" style="margin-top:1rem;">← Kembali ke Blog</a>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Yusuf Maulana — Mahasiswa Teknik Informatika | Semua Hak Dilindungi</p>
+    </footer>
+  </div>
+</body>
+</html>
